@@ -15,9 +15,9 @@ A Java-based Banking Management System developed to simulate real-world banking 
 
 # 📖 Overview
 
-**ByteBank** is a desktop banking application built using **Java**, **Java Swing**, and **MySQL**. It enables users to perform common banking operations such as account creation, deposits, withdrawals, money transfers, and balance inquiries.
+**ByteBank** is a desktop banking application built using **Java**, **Java Fx**, and **MySQL**. It enables users to perform common banking operations such as account creation, deposits, withdrawals, money transfers, and balance inquiries.
 
-The project demonstrates the practical implementation of **Object-Oriented Programming (OOP)** concepts, database connectivity using **JDBC**, and GUI development using **Java Swing**.
+The project demonstrates the practical implementation of **Object-Oriented Programming (OOP)** concepts, database connectivity using **JDBC**, and GUI development using **JavaFx**.
 
 ---
 
@@ -42,7 +42,7 @@ The project demonstrates the practical implementation of **Object-Oriented Progr
 | Technology | Purpose |
 |------------|---------|
 | Java | Core Programming |
-| Java Swing | GUI Development |
+| Java Fx | GUI Development |
 | JDBC | Database Connectivity |
 | MySQL | Database |
 | IntelliJ IDEA / VS Code | IDE |
